@@ -1,0 +1,187 @@
+[
+  {
+    "id": "hemoglobin",
+    "test_name": "Hemoglobin",
+    "synonyms": [
+      "Hb",
+      "Hgb",
+      "Haemoglobin",
+      "Hemoglobin Test",
+      "Hemoglobin Level"
+    ],
+    "accepted_units": ["g/dL"],
+    "summary": "Hemoglobin is a protein in red blood cells that transports oxygen throughout the body. A hemoglobin test measures the amount of this protein in the blood. Results outside the reference range may have several explanations and should be considered alongside symptoms, medical history, and other blood tests.",
+    "source_title": "Hemoglobin Test",
+    "source_url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+  },
+  {
+    "id": "hba1c",
+    "test_name": "HbA1c",
+    "synonyms": [
+      "A1c",
+      "Hemoglobin A1c",
+      "Haemoglobin A1c",
+      "Glycated Hemoglobin",
+      "Glycated Hemoglobin (A1c)",
+      "Glycosylated Hemoglobin",
+      "Glycohemoglobin"
+    ],
+    "accepted_units": ["%"],
+    "summary": "The HbA1c test reflects average blood glucose levels over approximately two to three months. It measures the proportion of hemoglobin with glucose attached to it. Certain conditions affecting red blood cells may influence the result. A healthcare provider interprets this measurement in the appropriate clinical context.",
+    "source_title": "Hemoglobin A1C (HbA1c) Test",
+    "source_url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+  },
+  {
+    "id": "tsh",
+    "test_name": "TSH",
+    "synonyms": [
+      "Thyroid Stimulating Hormone",
+      "Thyroid-Stimulating Hormone",
+      "Thyrotropin",
+      "TSH Test",
+      "Serum TSH"
+    ],
+    "accepted_units": ["mIU/L"],
+    "summary": "TSH is a hormone produced by the pituitary gland that regulates thyroid hormone production. The TSH blood test provides information about thyroid function. Other thyroid hormone measurements and clinical information may be necessary to understand the result.",
+    "source_title": "TSH (Thyroid-stimulating hormone) Test",
+    "source_url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+  },
+  {
+    "id": "fasting_glucose",
+    "test_name": "Fasting Blood Glucose",
+    "synonyms": [
+      "Fasting Blood Sugar",
+      "FBS",
+      "FBG",
+      "Fasting Plasma Glucose",
+      "FPG",
+      "Fasting Glucose",
+      "Glucose Fasting"
+    ],
+    "accepted_units": ["mg/dL", "mmol/L"],
+    "summary": "A fasting blood glucose test measures the amount of glucose in the blood after a period without food. Glucose supplies energy to the body's cells. The meaning of a result depends on testing conditions and other clinical information.",
+    "source_title": "Blood Glucose Test",
+    "source_url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+  },
+  {
+    "id": "wbc",
+    "test_name": "WBC",
+    "synonyms": [
+      "White Blood Cell Count",
+      "White Blood Count",
+      "Leukocyte Count",
+      "Total Leukocyte Count",
+      "Total WBC Count",
+      "TLC"
+    ],
+    "accepted_units": ["10^3/uL"],
+    "summary": "White blood cells are part of the immune system and help protect the body from infections. A white blood cell count measures their number in the blood. Many different factors can influence this measurement, and other tests may be needed to understand its significance.",
+    "source_title": "White Blood Count (WBC)",
+    "source_url": "https://www.medlineplus.gov/lab-tests/white-blood-count-wbc/"
+  },
+  {
+    "id": "platelets",
+    "test_name": "Platelets",
+    "synonyms": [
+      "Platelet Count",
+      "PLT",
+      "Thrombocyte Count",
+      "Blood Platelet Count"
+    ],
+    "accepted_units": ["10^3/uL"],
+    "summary": "Platelets are small blood cell fragments that help form clots and control bleeding. A platelet count measures how many platelets are present in the blood. The count alone does not establish the reason for a result outside the reference range.",
+    "source_title": "Platelet Tests",
+    "source_url": "https://medlineplus.gov/lab-tests/platelet-tests/"
+  },
+  {
+    "id": "total_cholesterol",
+    "test_name": "Total Cholesterol",
+    "synonyms": [
+      "Serum Total Cholesterol",
+      "Total Blood Cholesterol",
+      "Total Cholesterol Level",
+      "Cholesterol Total",
+      "TC"
+    ],
+    "accepted_units": ["mg/dL", "mmol/L"],
+    "summary": "Total cholesterol measures the overall amount of cholesterol in the blood. Cholesterol is a substance involved in normal body functions. Total cholesterol is usually considered together with individual cholesterol measurements and other cardiovascular risk factors.",
+    "source_title": "Cholesterol Levels",
+    "source_url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+  },
+  {
+    "id": "ldl",
+    "test_name": "LDL",
+    "synonyms": [
+      "LDL Cholesterol",
+      "LDL-C",
+      "Low Density Lipoprotein",
+      "Low-Density Lipoprotein Cholesterol",
+      "LDL Cholesterol Level"
+    ],
+    "accepted_units": ["mg/dL", "mmol/L"],
+    "summary": "LDL particles transport cholesterol through the bloodstream. Elevated LDL cholesterol can contribute to cholesterol accumulation in artery walls over time. Healthcare providers interpret LDL measurements together with other cardiovascular risk factors.",
+    "source_title": "Cholesterol Levels",
+    "source_url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+  },
+  {
+    "id": "hdl",
+    "test_name": "HDL",
+    "synonyms": [
+      "HDL Cholesterol",
+      "HDL-C",
+      "High Density Lipoprotein",
+      "High-Density Lipoprotein Cholesterol",
+      "HDL Cholesterol Level"
+    ],
+    "accepted_units": ["mg/dL", "mmol/L"],
+    "summary": "HDL particles help transport cholesterol back to the liver. HDL cholesterol is one component of a lipid profile. Its significance depends on the other cholesterol measurements and the person's overall cardiovascular health.",
+    "source_title": "Cholesterol Levels",
+    "source_url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+  },
+  {
+    "id": "triglycerides",
+    "test_name": "Triglycerides",
+    "synonyms": [
+      "Triglyceride",
+      "TG",
+      "Serum Triglycerides",
+      "Blood Triglycerides",
+      "Triglyceride Level"
+    ],
+    "accepted_units": ["mg/dL", "mmol/L"],
+    "summary": "Triglycerides are fats in the blood that are involved in energy storage. A triglyceride test measures their concentration in the bloodstream. Food intake and other factors may affect the measurement, which is commonly reviewed alongside cholesterol results.",
+    "source_title": "Triglycerides Test",
+    "source_url": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+  },
+  {
+    "id": "creatinine",
+    "test_name": "Creatinine",
+    "synonyms": [
+      "Serum Creatinine",
+      "Blood Creatinine",
+      "Plasma Creatinine",
+      "Creatinine Blood Test",
+      "SCr"
+    ],
+    "accepted_units": ["mg/dL"],
+    "summary": "Creatinine is a waste product associated with normal muscle activity. The kidneys filter creatinine from the blood. Blood creatinine measurements provide information relevant to kidney function, but muscle mass, age, and other factors can influence the result.",
+    "source_title": "Creatinine Test",
+    "source_url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+  },
+  {
+    "id": "vitamin_d",
+    "test_name": "Vitamin D",
+    "synonyms": [
+      "25-Hydroxyvitamin D",
+      "25 Hydroxy Vitamin D",
+      "25(OH)D",
+      "25-OH Vitamin D",
+      "Vitamin D Total",
+      "Calcidiol"
+    ],
+    "accepted_units": ["ng/mL", "nmol/L"],
+    "summary": "Vitamin D supports calcium absorption and bone health. The 25-hydroxyvitamin D blood test measures the main circulating form used to assess vitamin D status. A healthcare provider considers the measurement alongside relevant health information.",
+    "source_title": "Vitamin D Test",
+    "source_url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
+  }
+]
